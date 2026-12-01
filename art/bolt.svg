@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <radialGradient id="room" cx="50%" cy="38%" r="75%">
+      <stop offset="0" stop-color="#FFF1D9"/>
+      <stop offset="0.6" stop-color="#FAD3A6"/>
+      <stop offset="1" stop-color="#E9A878"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FFFAEE" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#FFFAEE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF6EA"/>
+      <stop offset="1" stop-color="#EBD4BB"/>
+    </linearGradient>
+    <linearGradient id="belly" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9AD6CC"/>
+      <stop offset="1" stop-color="#6FB3AA"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4A3550"/>
+      <stop offset="1" stop-color="#2E2135"/>
+    </linearGradient>
+    <linearGradient id="mug" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F0805E"/>
+      <stop offset="1" stop-color="#D45E40"/>
+    </linearGradient>
+    <radialGradient id="bulb" cx="40%" cy="35%" r="65%">
+      <stop offset="0" stop-color="#FFE3A3"/>
+      <stop offset="1" stop-color="#FF9A55"/>
+    </radialGradient>
+  </defs>
+
+  <!-- warm room and window glow -->
+  <rect width="1024" height="1024" fill="url(#room)"/>
+  <circle cx="512" cy="470" r="400" fill="url(#halo)"/>
+  <g fill="#FFFFFF" opacity="0.55">
+    <path d="M170 210 l10 26 26 10 -26 10 -10 26 -10 -26 -26 -10 26 -10z"/>
+    <path d="M860 300 l8 20 20 8 -20 8 -8 20 -8 -20 -20 -8 20 -8z"/>
+    <path d="M820 150 l6 14 14 6 -14 6 -6 14 -6 -14 -14 -6 14 -6z"/>
+  </g>
+
+  <!-- floor shadow -->
+  <ellipse cx="512" cy="888" rx="250" ry="34" fill="#A9643A" opacity="0.22"/>
+
+  <g stroke="#4A2E24" stroke-width="13" stroke-linejoin="round" stroke-linecap="round">
+    <!-- antenna -->
+    <path d="M512 232 C512 200 520 180 530 158" fill="none"/>
+    <circle cx="534" cy="140" r="28" fill="url(#bulb)"/>
+
+    <!-- feet -->
+    <ellipse cx="430" cy="858" rx="62" ry="34" fill="url(#shell)"/>
+    <ellipse cx="594" cy="858" rx="62" ry="34" fill="url(#shell)"/>
+
+    <!-- body -->
+    <rect x="352" y="590" width="320" height="250" rx="100" fill="url(#belly)"/>
+
+    <!-- ear bolts -->
+    <rect x="236" y="368" width="70" height="104" rx="30" fill="#F2A56B"/>
+    <rect x="718" y="368" width="70" height="104" rx="30" fill="#F2A56B"/>
+
+    <!-- head -->
+    <rect x="282" y="226" width="460" height="374" rx="140" fill="url(#shell)"/>
+    <!-- face screen -->
+    <rect x="336" y="292" width="352" height="238" rx="100" fill="url(#screen)"/>
+  </g>
+
+  <!-- head shine -->
+  <path d="M340 268 C390 248 450 242 500 244" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- eyes: big, glowing, looking at the cup -->
+  <g>
+    <ellipse cx="444" cy="402" rx="40" ry="50" fill="#FFD27A"/>
+    <ellipse cx="588" cy="402" rx="40" ry="50" fill="#FFD27A"/>
+    <circle cx="458" cy="384" r="15" fill="#FFFFFF"/>
+    <circle cx="602" cy="384" r="15" fill="#FFFFFF"/>
+    <circle cx="436" cy="424" r="7" fill="#FFFFFF" opacity="0.8"/>
+    <circle cx="580" cy="424" r="7" fill="#FFFFFF" opacity="0.8"/>
+  </g>
+  <!-- blush and smile -->
+  <ellipse cx="386" cy="470" rx="30" ry="17" fill="#FF8C9E" opacity="0.8"/>
+  <ellipse cx="646" cy="470" rx="30" ry="17" fill="#FF8C9E" opacity="0.8"/>
+  <path d="M488 462 Q516 494 544 462" fill="none" stroke="#FFD27A" stroke-width="11" stroke-linecap="round"/>
+
+  <!-- chest heart light -->
+  <path d="M434 672 c-10 -18 -40 -12 -36 10 c3 16 22 26 36 38 c14 -12 33 -22 36 -38 c4 -22 -26 -28 -36 -10z" fill="#FFE7EC" stroke="#4A2E24" stroke-width="8" stroke-linejoin="round"/>
+
+  <!-- steam -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" opacity="0.9">
+    <path d="M626 560 C600 530 652 512 626 482"/>
+    <path d="M680 556 C654 522 708 500 680 462"/>
+    <path d="M734 562 C712 536 756 518 734 494"/>
+  </g>
+
+  <g stroke="#4A2E24" stroke-width="13" stroke-linejoin="round" stroke-linecap="round">
+    <!-- mug handle -->
+    <path d="M770 640 C830 636 834 716 770 714" fill="none" stroke-width="30"/>
+    <path d="M770 640 C830 636 834 716 770 714" fill="none" stroke="#E46C4C" stroke-width="12"/>
+    <!-- mug -->
+    <path d="M592 602 L780 602 L768 770 Q764 792 742 792 L630 792 Q608 792 604 770 Z" fill="url(#mug)"/>
+    <!-- coffee surface -->
+    <ellipse cx="686" cy="604" rx="94" ry="20" fill="#6B3B26"/>
+  </g>
+  <!-- latte heart and mug detail -->
+  <path d="M686 600 c-6 -9 -24 -7 -22 4 c2 6 14 10 22 14 c8 -4 20 -8 22 -14 c2 -11 -16 -13 -22 -4z" fill="#F4D7B5"/>
+  <path d="M624 650 L628 740" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" opacity="0.6"/>
+  <g fill="#FFF4E6">
+    <circle cx="700" cy="700" r="10"/>
+    <circle cx="730" cy="680" r="7"/>
+    <circle cx="670" cy="730" r="7"/>
+  </g>
+
+  <!-- arms wrapping the mug -->
+  <g stroke="#4A2E24" stroke-width="13" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M378 660 C420 760 520 770 600 724" fill="none" stroke-width="44"/>
+    <path d="M378 660 C420 760 520 770 600 724" fill="none" stroke="#F4E4D0" stroke-width="20"/>
+    <circle cx="608" cy="718" r="30" fill="url(#shell)"/>
+    <path d="M640 790 C660 812 690 814 710 806" fill="none" stroke-width="40"/>
+    <path d="M640 790 C660 812 690 814 710 806" fill="none" stroke="#F4E4D0" stroke-width="16"/>
+    <ellipse cx="716" cy="800" rx="34" ry="24" fill="url(#shell)"/>
+  </g>
+</svg>
